@@ -1,7 +1,7 @@
 {
-  "status": "full",
-  "pending_status": "open",
-  "last_checked": "2027-01-01T00:12:03+00:00",
+  "status": "open",
+  "pending_status": null,
+  "last_checked": "2027-01-01T06:59:40+00:00",
   "history": [
     {
       "status": "full",
@@ -14,6 +14,10 @@
     {
       "status": "full",
       "changed_at": "2026-12-03T10:41:34+00:00"
+    },
+    {
+      "status": "open",
+      "changed_at": "2027-01-01T06:59:40+00:00"
     }
   ],
   "last_error": null
